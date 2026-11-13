@@ -1,7 +1,7 @@
 # 毎日3分数学(数学I用)— 作業ルール
 
 このリポジトリ(daily-math-drill-1)は、GitHub Pages で公開する生徒用アプリ「毎日3分数学(数学I)」です。
-公開URL: https://t-immr9.github.io/daily-math-drill-1/ (ポータル「数学演習室」= quiz-portal からリンク予定)
+公開URL: https://t-immr9.github.io/daily-math-drill-1/ (ポータル「数学演習室」= quiz-portal にリンク済み)
 2年生用は別リポジトリ daily-math-drill(数学II)。仕組みは共通で、問題と保存名が違う。
 
 ## このアプリのねらい
